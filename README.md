@@ -6,7 +6,7 @@
 
 Kaggle Expert · Codeforces Expert
 
-[Website](https://salemali7.github.io/) · [LinkedIn](https://www.linkedin.com/in/salem-ali-al-nawi/) · [Kaggle](https://www.kaggle.com/salemali7) · [Codeforces](https://codeforces.com/profile/SalemAli)
+[LinkedIn](https://www.linkedin.com/in/salem-ali-al-nawi/) · [Kaggle](https://www.kaggle.com/salemali7) · [Codeforces](https://codeforces.com/profile/SalemAli)
 
 </div>
 
@@ -56,7 +56,6 @@ Python · scikit-learn · FastAPI · MLflow · Docker · Kubernetes · GitHub Ac
 
 - **Kaggle Expert:** [kaggle.com/salemali7](https://www.kaggle.com/salemali7)
 - **Codeforces Expert:** [codeforces.com/profile/SalemAli](https://codeforces.com/profile/SalemAli)
-- **University programming competitions at JUST:** [results](https://www.just.edu.jo/FacultiesandDepartments/it/Pages/display.aspx?List=Spotlights&SID=95)
 
 ---
 
