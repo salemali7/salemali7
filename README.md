@@ -6,7 +6,13 @@
 
 Kaggle Expert · Codeforces Expert
 
-[LinkedIn](https://www.linkedin.com/in/salem-ali-al-nawi/) · [Kaggle](https://www.kaggle.com/salemali7) · [Codeforces](https://codeforces.com/profile/SalemAli)
+<table>
+  <tr>
+    <td align="center"><a href="https://www.linkedin.com/in/salem-ali-al-nawi/"><strong>LinkedIn</strong></a></td>
+    <td align="center"><a href="https://www.kaggle.com/salemali7"><strong>Kaggle</strong></a></td>
+    <td align="center"><a href="https://codeforces.com/profile/SalemAli"><strong>Codeforces</strong></a></td>
+  </tr>
+</table>
 
 </div>
 
@@ -14,53 +20,29 @@ Kaggle Expert · Codeforces Expert
 
 ## About
 
-Salem Ali Al-Nawi is an Artificial Intelligence student at Jordan University of Science and Technology (JUST). His work is driven by intellectual curiosity, a commitment to innovation, and an interest in solving complex problems.
+Salem Ali Al-Nawi is an Artificial Intelligence student at Jordan University of Science and Technology (JUST). His work is guided by intellectual rigor, precision, and a commitment to solving complex technical problems.
 
-His approach extends beyond applying existing technologies. He seeks to understand their underlying mechanisms, to examine conventional methods critically, and to explore new ideas that may contribute to the advancement of Artificial Intelligence.
+Rather than simply applying established tools, he seeks to understand their underlying principles, evaluate conventional methods critically, and explore principled ideas that advance intelligent systems.
 
-> His ambition is not simply to use intelligence, but to understand it, improve it, and contribute to building the next generation of intelligent systems.
+> His objective is not merely to apply intelligence, but to understand it, refine it, and contribute meaningfully to the next generation of intelligent systems.
 
 ---
 
-## Research Interests
+## Interests
 
 | Area | Focus |
-|---|---|
-| Artificial General Intelligence (AGI) | General, adaptable, and capable intelligent systems |
+| :--- | :--- |
+| Artificial General Intelligence (AGI) | General-purpose, adaptable, and autonomous intelligent systems |
 | Large Language Models (LLMs) | Architectures, reasoning, optimization, and emergent capabilities |
-| Computer Vision | Visual understanding, image recognition, and deep learning architectures |
-| Machine Learning and Deep Learning | Algorithms, optimization techniques, and novel model architectures |
-| Natural Language Processing (NLP) | Language understanding, speech, and intelligent language systems |
-| Optimization Algorithms | Methods for efficient learning and problem solving |
-
----
-
-## Selected Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Pathly](https://github.com/salemali7/Pathly) | An AI-powered career platform that analyzes a candidate's CV and objectives and generates a personalized career development path. | Gemini, Next.js, FastAPI, n8n |
-| [Telecom Churn Prediction Service](https://github.com/salemali7/ai381-telecom-churn) | A production-grade machine learning service that predicts subscriber churn probability, assigns a risk tier, and explains the contributing risk factors. | scikit-learn, FastAPI, MLflow, Docker, Kubernetes, GitHub Actions |
-| [Kaggle Notebooks](https://github.com/salemali7/Kaggle) | Regression models for car price and housing price prediction. | Python, Jupyter, scikit-learn |
-| [Churn Prediction MLOps Pipeline](https://github.com/salemali7/ML-ops-lab2) | A containerized training pipeline and FastAPI inference microservice with automated testing and CI/CD. | FastAPI, pytest, Docker, GitHub Actions |
-
----
-
-## Technical Skills
-
-Python · scikit-learn · FastAPI · MLflow · Docker · Kubernetes · GitHub Actions · Next.js
-
----
-
-## Achievements
-
-- **Kaggle Expert:** [kaggle.com/salemali7](https://www.kaggle.com/salemali7)
-- **Codeforces Expert:** [codeforces.com/profile/SalemAli](https://codeforces.com/profile/SalemAli)
+| Machine Learning & Deep Learning | Core algorithms, optimization theory, and novel model architectures |
+| Natural Language Processing (NLP) | Language comprehension, speech, and multilingual intelligent systems |
+| Computer Vision | Visual perception, representation learning, and deep vision architectures |
+| Optimization Algorithms | Efficient methods for learning, inference, and combinatorial problem solving |
 
 ---
 
 <div align="center">
 
-Salem Ali Al-Nawi (also written Salem Ali Alnawi)
+<sub>Salem Ali Al-Nawi · Also written Salem Ali Alnawi</sub>
 
 </div>
